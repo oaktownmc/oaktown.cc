@@ -155,7 +155,7 @@ const serverList = [
     },
     {
         id: "teamFortress2",
-        name: "OAK TOWN | TF2 | CASUAL",
+        name: "OAK TOWN | TF2 | VANILLA",
         ip: "play.oaktown.cc:20024",
         game: "tf2"
     },
@@ -165,6 +165,8 @@ const serverList = [
         ip: "play.oaktown.cc:20026",
         game: "tf2"
     },
+    /*
+    // these have been down for a while and we are low on ram :(
     {
         id: "teamFortress2Classified",
         name: "OAK TOWN | TF2C | STANDARD",
@@ -179,6 +181,7 @@ const serverList = [
         game: "tf2",
         overrideGame: "tf2classic"
     },
+    */
     {
         id: "minecraftSurvival",
         name: "OAK TOWN | MINECRAFT SURVIVAL",
